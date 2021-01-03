@@ -1,5 +1,3 @@
-## Guidelines
-
 1. Pull changes from master
 2. Create branch from master (give it a meaningful name)
 3. Code on your branch
